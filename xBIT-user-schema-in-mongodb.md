@@ -1,4 +1,5 @@
-`{
+```
+{
   "_id": ObjectId,
   "id": String,
   "username": String,
@@ -16,7 +17,7 @@
     }
   ]
 }
-`
+```
 * _id: the internal unique id of mongodb.
 * id : the unique id of user, distinguish this from _id for readable.
 * username: 
