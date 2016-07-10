@@ -35,13 +35,17 @@ This doc is to define the RESTFul API of V1 x-bit
    GET 
    https://hostname/rest/settings/user/<id>
    {
-       "username": xxx,
-       "userKeys":
-       [
-           "key1",
-           "key2",
-           ...
-       ]
+       "status": 200,
+       "data": 
+       {
+           "username": xxx,
+           "userKeys":
+           [
+               "key1",
+               "key2",
+               ...
+           ]
+       }
    }
    ```
 4. Update User Info
@@ -56,6 +60,61 @@ This doc is to define the RESTFul API of V1 x-bit
            "key1",
            "key2",
            ...
+       ]
+   }
+   ```
+4. Delete a user
+   
+   ```
+   DELETE
+   https://hostname/rest/settings/user/<id>
+   {
+       "status": 200
+   }
+   ```
+#### Data API
+1. raw data
+
+   ```
+   GET
+   https://hostname/rest/data/rawdata/<key>
+   {
+       "status": 200
+       "data":
+       [
+           {
+               "timestamp": xxxx
+               "data": xxx
+           }
+       ]
+   }
+   ```
+2. upload data
+
+   ```
+   POST 
+   https://hostname/rest/data/<key>
+   [
+       {
+           "timestamp": xxxx,
+           "data": xxxx
+       }   
+   ]
+   ```   
+3. graph data
+   
+   ```
+   GET
+   https://hostname/rest/data/<key>
+   {
+       "status": 200,
+       "data":
+       [
+           {
+               "timestamp": xxx,
+               "data": xxx,
+               ...
+           }
        ]
    }
    ```
