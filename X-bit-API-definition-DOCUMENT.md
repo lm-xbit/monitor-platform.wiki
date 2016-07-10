@@ -8,6 +8,7 @@ This doc is to define the RESTFul API of V1 x-bit
 
 ## APIs
 #### User Manager
+
 1. Register
    
    ```
@@ -72,7 +73,9 @@ This doc is to define the RESTFul API of V1 x-bit
        "status": 200
    }
    ```
+
 #### Data API
+
 1. raw data
 
    ```
