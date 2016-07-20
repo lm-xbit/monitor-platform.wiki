@@ -79,15 +79,20 @@ This doc is to define the RESTFul API of V1 x-bit
 1. raw data
 
    ```
-   GET
-   https://hostname/rest/data/rawdata/<key>
+   POST
+   https://hostname/rest/data/<key>
    {
-       "status": 200
+       "status": 200,
+       "message": "OK",
        "data":
        [
            {
-               "timestamp": xxxx
-               "data": xxx
+               "timestamp": xxxx,
+               "metrics": [{
+                    "name": "metric1", "value": 123
+                }, ...,  {
+                    "name": "metricN", "value": 789
+                }]
            }
        ]
    }
