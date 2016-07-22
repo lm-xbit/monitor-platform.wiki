@@ -1,10 +1,10 @@
 = = = = = = = = Install
-1. install node, npm
-2. install webpack 
+=== install node, npm
+=== install webpack 
   npm install -g webpack
-3. init project
+=== init project
   npm init
-4. write dependences into project
+=== write dependences into project
     //add webpack
     `npm install webpack --save-dev`
     //add html genterator
