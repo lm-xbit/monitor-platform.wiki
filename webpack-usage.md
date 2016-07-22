@@ -8,6 +8,8 @@
     `npm install webpack --save-dev`
 
     `npm install html-webpack-plugin --save-dev`
+
+    `npm install webpack-dev-server --save-dev`
 # Usage
 after config webpack.config.js. 
 run `webpack` on the root folder of your project.
