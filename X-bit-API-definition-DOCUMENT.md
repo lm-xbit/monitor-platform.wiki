@@ -16,22 +16,39 @@ This doc is to define the RESTFul API of V1 x-bit
    https://hostname/rest/settings/register
    {
      "username": xxx,
-     "password": xxx,
-     "phonenumber": xxx
+     "password": xxx
+   }
+   ```
+   ie:
+   ```
+   https://52.197.83.138/rest/settings/register
+   {
+       "username": "robin.deng",
+       "password": "xxxxxxxxxx"
    }
    ```
 2. Login:
 
    ```
-   GET 
+   POST
    https://hostname/rest/settings/login
    {
       "username": xxx,
       "password": xxx
    }
    ``` 
+   Response:
+   ```
+   {
+       "status": 200,
+       "errmsg": "OK",
+       "data": {
+           "id": 1
+       }
+   }
+   ```
 3. List user Info:
-   
+   (We can use session or basic authentication)
    ```
    GET 
    https://hostname/rest/settings/user/<id>
@@ -79,7 +96,7 @@ This doc is to define the RESTFul API of V1 x-bit
 1. raw data
 
    ```
-   POST
+   GET
    https://hostname/rest/data/<key>
    {
        "status": 200,
@@ -105,9 +122,16 @@ This doc is to define the RESTFul API of V1 x-bit
    [
        {
            "timestamp": xxxx,
-           "data": xxxx
-       }   
+           "metrics": [{
+                "name": "metric1", "value": 123
+            }, 
+            ...,  
+            {
+                "name": "metricN", "value": 789
+            }]
+       }
    ]
+   
    ```   
 3. graph data
    
@@ -116,12 +140,16 @@ This doc is to define the RESTFul API of V1 x-bit
    https://hostname/rest/data/<key>
    {
        "status": 200,
+       "message": "OK",
        "data":
        [
            {
-               "timestamp": xxx,
-               "data": xxx,
-               ...
+               "timestamp": xxxx,
+               "metrics": [{
+                    "name": "metric1", "value": 123
+                }, ...,  {
+                    "name": "metricN", "value": 789
+                }]
            }
        ]
    }
