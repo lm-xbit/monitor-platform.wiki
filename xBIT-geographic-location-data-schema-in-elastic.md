@@ -3,20 +3,41 @@ PUT xbit
 {
   "mappings": {
     "geoData": {
+       "_all": {
+          "enabled": false
+       },
+       "_source": {
+          "enabled": true
+      },
       "properties": {
         "key": {
           "type": "string"
         },
-        "time": {
-          "type": "date"
+        "@timestamp": {
+          "type": "date",
+          "format": "strict_date_optional_time||epoch_millis",
+          "doc_values": true
         },
-        "location": {
-          "type": "geo_point",
-          "lat_lon": true
-        },
-        "speed": {
-          "type": "double"
-        }
+       "location": { 
+          "properties": {
+             "lat": {
+                "type": "double",
+                "index": "no",
+                "doc_values": true
+              },
+              "lon": {
+                  "type": "double",
+                  "index": "no",
+                  "doc_values": true
+               },
+              "speed": {
+                  "type": "double",
+                  "index": "no",
+                  "doc_values": true
+               }
+            }
+         }
+        
       }
     }
   }
