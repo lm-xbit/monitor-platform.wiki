@@ -1,9 +1,10 @@
 ```
+PUT xbit
 {
   "mappings": {
-    "userloc": {
+    "geoData": {
       "properties": {
-        "uid": {
+        "key": {
           "type": "string"
         },
         "time": {
