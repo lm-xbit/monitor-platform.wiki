@@ -105,11 +105,11 @@ This doc is to define the RESTFul API of V1 x-bit
        [
            {
                "timestamp": xxxx,
-               "metrics": [{
-                    "name": "metric1", "value": 123
-                }, ...,  {
-                    "name": "metricN", "value": 789
-                }]
+               "location": {
+                   "lat": xxx,
+                   "lon": xxx,
+                   "speed": xxx,
+               }
            }
        ]
    }
@@ -145,11 +145,11 @@ This doc is to define the RESTFul API of V1 x-bit
        [
            {
                "timestamp": xxxx,
-               "metrics": [{
-                    "name": "metric1", "value": 123
-                }, ...,  {
-                    "name": "metricN", "value": 789
-                }]
+              "location": {
+                   "lat": xxx,
+                   "lon": xxx,
+                   "speed": xxx,
+               }
            }
        ]
    }
