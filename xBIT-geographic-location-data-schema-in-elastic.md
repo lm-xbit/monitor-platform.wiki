@@ -20,17 +20,22 @@ PUT xbit
         },
        "location": { 
           "properties": {
-             "lat": {
+             "latitude": {
                 "type": "double",
                 "index": "no",
                 "doc_values": true
               },
-              "lon": {
+              "longitude": {
                   "type": "double",
                   "index": "no",
                   "doc_values": true
                },
-              "speed": {
+              "altitude": {
+                  "type": "double",
+                  "index": "no",
+                  "doc_values": true
+               },
+              "accuracy": {
                   "type": "double",
                   "index": "no",
                   "doc_values": true
