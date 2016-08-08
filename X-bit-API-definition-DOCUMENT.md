@@ -106,9 +106,10 @@ This doc is to define the RESTFul API of V1 x-bit
            {
                "timestamp": xxxx,
                "location": {
-                   "lat": xxx,
-                   "lon": xxx,
-                   "speed": xxx,
+                   "latitude": xxx,
+                   "longitude": xxx,
+                   "altitude": xxx,
+                   "ccuracy":xxx
                }
            }
        ]
@@ -146,9 +147,10 @@ This doc is to define the RESTFul API of V1 x-bit
            {
                "timestamp": xxxx,
               "location": {
-                   "lat": xxx,
-                   "lon": xxx,
-                   "speed": xxx,
+                   "latitude": xxx,
+                   "longitude": xxx,
+                   "altitude": xxx,
+                   "ccuracy":xxx
                }
            }
        ]
