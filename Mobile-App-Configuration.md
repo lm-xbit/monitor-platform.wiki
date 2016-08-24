@@ -3,17 +3,17 @@ The mobile APP is used as a prototype application by reporting collected GPS inf
 All communication between APP and server shall go through HTTP/1.1
 
 We use a simple JSON format as the configuraiton, so the configuration shall have following information
-{
-   gate: {
-      ssl: true or false,
-      host: <ip v4 address>
-      port: 8080 
-   },
-   app: {
-      key: <server generate secret key>
-      type: mobile-track
-   }
-}
+`{`
+   `gate: {`
+      `ssl: true or false,`
+      `host: <ip v4 address>`
+      `port: 8080 `
+   `},`
+   `app: {`
+      `key: <server generate secret key>`
+      `type: mobile-track`
+   `}`
+`}`
 
 In above configuration JSON, the **gate** subobject gives the server information that the APP shall contact for any operation (report data, get direction, etc.), the **app** sub-object gives information about the APP itself so server can know what kind of application it is and for which user the data shall be processed for.
 
