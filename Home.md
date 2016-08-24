@@ -6,4 +6,5 @@ Welcome to the monitor-platform wiki!
 ### [MongoDB User Info](https://github.com/lm-xbit/monitor-platform/wiki/xBIT-user-schema-in-mongodb)
 # Prototype App
 ## Mobile APP
-### Android
+### Configuration
+### Android Client
