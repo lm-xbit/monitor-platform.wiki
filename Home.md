@@ -7,4 +7,4 @@ Welcome to the monitor-platform wiki!
 # Prototype App
 ## Mobile APP
 ### [Configuration](https://github.com/lm-xbit/monitor-platform/wiki/Mobile-App-Configuration)
-### [Android Client]
+### [Android Client](https://github.com/lm-xbit/monitor-platform/wiki/Android-Client)
