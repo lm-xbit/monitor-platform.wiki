@@ -5,5 +5,6 @@ To install Android Client
 4. The installed APP will save the configuration information
 5. The installed APP shall use saved configuration to contact server by post to https://hostname/rest/connect/:key:. The payload is optional. If it is given, it should be a string describing the installed client (like phone type, etc.? system information?)
 {
-    info: "this is Li Wen's APP"
+    code: "code used to connect",
+    info: <an opaque JSON object represents the important mobile information"
 }
