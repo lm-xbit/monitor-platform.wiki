@@ -115,6 +115,30 @@ This doc is to define the RESTFul API of V1 x-bit
        ]
    }
    ```
+
+   ```
+   GET
+   https://hostname/rest/data/<key>?from=1472719254000&to=1472719354000&aggs=3
+   {
+       "status": 200,
+       "message": "OK",
+       "data":
+       [
+           {
+               "timestamp": xxxx,
+               "location": {
+                   "latitude": xxx,
+                   "longitude": xxx,
+                   "altitude": xxx,
+                   "accuracy":xxx
+               }
+           }
+       ]
+   }
+   ```
+   from: it's the start timestamp you want to get the aggregation data
+   to: the end timestamp you want to get the aggregation data
+   aggs: the aggregation time in minute, ie. is aggs=3, then it means that all the data in 3 minutes will be aggregate to only one data
 2. upload data
 
    ```
