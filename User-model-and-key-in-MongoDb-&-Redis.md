@@ -1,5 +1,5 @@
 ## Users ##
-`
+```
 {
     id:int,
     email:string,
@@ -12,7 +12,7 @@
         }
     ]
 }
-`
+```
 
 ## Users In Redis ##
 In Redis, we only store id and the keys
