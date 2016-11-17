@@ -1,7 +1,7 @@
 ## Users ##
 ```
 {
-    id:int,
+    id:string,
     email:string,
     password:string,
     keys: [
@@ -18,3 +18,28 @@
 In Redis, we only store id and the keys
 the keys is store Set in redis, the Set name is like xbit_id. 
 
+For example the user:
+```
+{
+    "id": "abcd",
+    "email": "example@logicmonitor.com",
+    "password": "xxx",
+    "keys": [
+        {
+            "name": "device1",
+            "type": "mobile",
+            "key": "k1"
+        },
+        {
+            "name": "device2",
+            "type": "mobile",
+            "key": "k2"
+        }
+    ]
+}
+```
+
+So the data in Redis is 
+```
+"abcd" -> Set("k1", "k2")
+```
