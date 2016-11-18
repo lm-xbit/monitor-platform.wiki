@@ -41,5 +41,5 @@ For example the user:
 
 So the data in Redis is 
 ```
-"abcd" -> Set("k1", "k2")
+"mobile" -> Set("k1", "k2")
 ```
